@@ -51,7 +51,7 @@ module.Races = {
 	},
 
 		["Pharaoh"] = {
-		PlayersPermission = {"AX7_RAFT", "AiraDEV6"},
+		PlayersPermission = {"AX7_RAFT", "AiraDEV6", "sonecarlk33"},
 		Icon = 18457646667,
 		RaceName = "Pharaoh",
 		RaceTag = "Pharaoh",
