@@ -25,7 +25,6 @@ module.Races = {
 		RaceName = "majin",
 		RaceTag = "majin",
 	},
-		},
 	["Ghoul"] = {
 		PlayersPermission = {"sonecarlk333", "AiraDEV6"},
 		Icon = 1176423962,
